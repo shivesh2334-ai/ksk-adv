@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>KSK Advisors | Banking Experience. Business Results.</title>
+  <meta name="description" content="KSK Advisors is a specialist advisory firm built on decades of frontline banking and corporate experience. We bridge the gap between ambitious businesses and capital, structure, and talent.">
+  <meta name="keywords" content="project funding, real estate advisory, MSME funding, CGTMSE, SIDBI, investment planning, sales training, DPR preparation, CMA data, bank liaison">
+  <meta name="author" content="KSK Advisors">
+  
+  <!-- Open Graph / Social Media Meta Tags -->
+  <meta property="og:title" content="KSK Advisors | Banking Experience. Business Results.">
+  <meta property="og:description" content="Specialist advisory firm for funding, real estate, investment strategy, and workforce development. 80+ years combined experience.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://via.placeholder.com/1200x630?text=KSK+Advisors">
+  <meta property="og:url" content="https://kskadvisors.com">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="KSK Advisors">
+  <meta name="twitter:description" content="Banking Experience. Business Results.">
+  
+  <!-- Schema Markup for FinancialService -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FinancialService",
+    "name": "KSK Advisors",
+    "description": "Specialist advisory firm built on decades of frontline banking and corporate experience.",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "New Delhi",
+      "addressRegion": "Delhi",
+      "addressCountry": "India"
+    },
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "contactType": "customer service",
+      "telephone": "+91-9876543210",
+      "email": "connect@kskadvisors.com"
+    },
+    "sameAs": [
+      "https://www.linkedin.com/company/ksk-advisors",
+      "https://twitter.com/kskadvisors"
+    ],
+    "priceRange": "$$",
+    "openingHours": "Mo-Fr 09:00-18:00"
+  }
+  </script>
+  
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+      background-color: #f8fafc;
+      color: #0f172a;
+      line-height: 1.5;
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .bg-white { background-color: #ffffff; }
+    .bg-dark { background-color: #0a2540; }
+    .bg-accent { background-color: #0057b3; }
+    .bg-light-accent { background-color: #eef2ff; }
+    .text-center { text-align: center; }
+    .section { padding: 80px 0; }
+    .section-sm { padding: 48px 0; }
+
+    h1 {
+      font-size: 3rem;
+      font-weight: 800;
+      line-height: 1.2;
+      margin-bottom: 20px;
+      letter-spacing: -0.02em;
+    }
+    h2 {
+      font-size: 2.2rem;
+      font-weight: 700;
+      margin-bottom: 40px;
+      letter-spacing: -0.01em;
+      border-left: 6px solid #0057b3;
+      padding-left: 24px;
+    }
+    h3 {
+      font-size: 1.5rem;
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+    h4 {
+      font-size: 1.2rem;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: #0057b3;
+      color: white;
+      padding: 14px 32px;
+      border-radius: 40px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: all 0.3s ease;
+      border: none;
+      cursor: pointer;
+      font-size: 1rem;
+    }
+    .btn-outline {
+      background: transparent;
+      border: 2px solid #0057b3;
+      color: #0057b3;
+    }
+    .btn-outline:hover {
+      background: #0057b3;
+      color: white;
+      transform: translateY(-2px);
+    }
+    .btn:hover {
+      background-color: #003d7a;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(0,87,179,0.2);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 32px;
+    }
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 32px; }
+    .grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px; }
+
+    .card {
+      background: white;
+      border-radius: 28px;
+      padding: 32px;
+      box-shadow: 0 10px 30px -8px rgba(0,0,0,0.05);
+      transition: all 0.25s ease;
+      border: 1px solid #eef2ff;
+    }
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 24px 40px -16px rgba(0,0,0,0.12);
+    }
+
+    .stat-badge {
+      background: #f1f5f9;
+      border-radius: 100px;
+      padding: 10px 24px;
+      font-weight: 700;
+      display: inline-block;
+    }
+
+    .team-card {
+      background: white;
+      border-radius: 28px;
+      padding: 28px;
+      text-align: center;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.04);
+      transition: 0.2s;
+    }
+    .team-img {
+      width: 110px;
+      height: 110px;
+      background: linear-gradient(135deg, #0057b3 0%, #2b7cd0 100%);
+      border-radius: 50%;
+      margin: 0 auto 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      font-size: 42px;
+      color: white;
+    }
+    .client-badge {
+      background: #f1f5f9;
+      padding: 8px 22px;
+      border-radius: 40px;
+      font-weight: 500;
+      display: inline-block;
+      margin: 6px;
+      font-size: 0.9rem;
+    }
+    footer {
+      background: #0a2540;
+      color: #cbd5e1;
+      padding: 56px 0 24px;
+    }
+    .social-icon {
+      display: inline-block;
+      margin: 0 10px;
+      font-size: 26px;
+      color: white;
+      transition: 0.2s;
+    }
+    .floating-wa {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      background: #25D366;
+      border-radius: 50px;
+      padding: 12px 24px;
+      color: white;
+      font-weight: bold;
+      text-decoration: none;
+      box-shadow: 0 6px 16px rgba(0,0,0,0.2);
+      z-index: 1000;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-family: inherit;
+      transition: 0.2s;
+    }
+    .floating-wa:hover { transform: scale(1.03); background: #20b859; }
+
+    @media (max-width: 768px) {
+      h1 { font-size: 2.2rem; }
+      h2 { font-size: 1.7rem; }
+      .section { padding: 50px 0; }
+      .grid-2 { grid-template-columns: 1fr; }
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .logo-icon {
+      background: #0a2540;
+      color: white;
+      font-weight: 800;
+      font-size: 28px;
+      padding: 8px 16px;
+      border-radius: 14px;
+      letter-spacing: -1px;
+    }
+    .logo-text-main {
+      font-weight: 800;
+      font-size: 1.8rem;
+      letter-spacing: -0.5px;
+      line-height: 1.2;
+    }
+    .logo-tagline {
+      font-size: 0.75rem;
+      font-weight: 500;
+      color: #0057b3;
+      letter-spacing: 0.3px;
+    }
+    nav a {
+      margin-left: 28px;
+      text-decoration: none;
+      color: #1e293b;
+      font-weight: 500;
+      transition: 0.2s;
+    }
+    nav a:hover { color: #0057b3; }
+    header {
+      background: white;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.03);
+      padding: 20px 0;
+      position: sticky;
+      top: 0;
+      z-index: 999;
+    }
+    .flex-between {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    input, textarea {
+      width: 100%;
+      padding: 14px 18px;
+      border: 1px solid #cbd5e1;
+      border-radius: 60px;
+      font-family: inherit;
+      font-size: 0.95rem;
+    }
+    textarea { border-radius: 24px; }
+    .faq-item {
+      background: white;
+      border-radius: 20px;
+      padding: 20px 28px;
+      margin-bottom: 16px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+      border: 1px solid #e2e8f0;
+    }
+    .faq-q {
+      font-weight: 700;
+      font-size: 1.1rem;
+      color: #0a2540;
+    }
+  </style>
+</head>
+<body>
+
+<!-- WhatsApp Floating Button for instant sales engagement -->
+<a href="https://wa.me/919876543210?text=Hello%20KSK%20Advisors%2C%20I%20need%20expert%20advice%20on%20funding%2Finvestment." class="floating-wa" target="_blank">
+  💬 WhatsApp | Talk to an expert
+</a>
+
+<header>
+  <div class="container flex-between">
+    <div class="logo">
+      <div class="logo-icon">KSK</div>
+      <div>
+        <div class="logo-text-main">ADVISORS</div>
+        <div class="logo-tagline">Banking Experience. Business Results.</div>
+      </div>
+    </div>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#team">Team</a>
+      <a href="#process">Process</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact" class="btn" style="padding: 8px 24px;">Book a Call</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- Hero -->
+  <section class="bg-white" style="padding: 60px 0 40px;">
+    <div class="container">
+      <div class="grid-2" style="align-items: center;">
+        <div>
+          <div style="background:#eef2ff; display:inline-block; padding:6px 18px; border-radius:40px; font-weight:600; font-size:0.8rem; margin-bottom:20px;">✦ INSTITUTIONAL ADVISORY</div>
+          <h1>Bankers who think like <span style="color:#0057b3;">businesses</span></h1>
+          <p style="font-size: 1.2rem; margin: 24px 0; color: #334155;">KSK Advisors is a specialist advisory firm built on decades of frontline banking and corporate experience. We bridge the gap between ambitious businesses and the capital, structure, and talent they need to grow.</p>
+          <div style="display: flex; gap: 16px; flex-wrap: wrap; margin-top: 24px;">
+            <a href="#contact" class="btn">🚀 Unlock funding →</a>
+            <a href="#services" class="btn-outline btn">Explore services</a>
+          </div>
+          <div style="margin-top: 36px;">
+            <span style="font-weight:600;">Trusted by industry leaders:</span>
+            <div style="margin-top: 12px;">
+              <span class="client-badge">Satyra Group</span>
+              <span class="client-badge">Gulshan Homes</span>
+              <span class="client-badge">AU Realty</span>
+              <span class="client-badge">Metro Group</span>
+              <span class="client-badge">Civitech Group</span>
+            </div>
+          </div>
+        </div>
+        <div style="background: linear-gradient(145deg, #eef2ff, #ffffff); border-radius: 40px; padding: 40px; text-align:center; border:1px solid #e0e7ff;">
+          <div style="font-size: 56px;">🏦📊</div>
+          <p style="margin: 20px 0 12px; font-weight: 700;">80+ years combined institutional depth</p>
+          <p>Term loans | CC | CGTMSE | SIDBI | Real Estate | Training</p>
+          <hr style="margin: 24px 0; border-color:#cbd5e1;">
+          <div class="grid-4" style="gap: 12px; margin-top: 12px;">
+            <div><strong>80+</strong><br>Yrs Exp</div>
+            <div><strong>4</strong><br>Verticals</div>
+            <div><strong>22+</strong><br>Banking</div>
+            <div><strong>100%</strong><br>Execution</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section (based on doc) -->
+  <section id="services" class="section bg-light-accent">
+    <div class="container">
+      <h2>What We Do — Our Services</h2>
+      <div class="grid">
+        <div class="card"><div class="icon-large" style="font-size: 40px; margin-bottom: 20px;">📋</div><h3>Project Planning & Funding</h3><p>Bankable DPRs & feasibility reports, CMA data as per RBI frameworks, Term loans, CC, CGTMSE, SIDBI & NBFC, legal/technical/valuation liaison.</p></div>
+        <div class="card"><div class="icon-large" style="font-size: 40px;">🏗️</div><h3>Real Estate Planning & Funding</h3><p>Residential & commercial viability reports, institutional funding tie-ups, investment analysis & due diligence.</p></div>
+        <div class="card"><div class="icon-large" style="font-size: 40px;">🎓</div><h3>Functional & Behavioural Training</h3><p>Sales trainings, detailed frameworks, leadership programs for MSMEs, banking & credit training for DSAs, content development.</p></div>
+        <div class="card"><div class="icon-large" style="font-size: 40px;">📈</div><h3>Investment Planning</h3><p>Corporate & business expansion advisory, commercial & residential portfolios, pitch deck creation & capital restructuring.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- What Sets Us Apart -->
+  <section class="section bg-white">
+    <div class="container">
+      <h2>Why KSK — What Sets Us Apart</h2>
+      <div class="grid">
+        <div class="card"><span style="font-size: 32px; font-weight:800; color:#0057b3;">01</span><h3>Bankers who think like businesses</h3><p>Our leadership spent careers inside institutional banking. We understand what lenders look for and structure proposals accordingly — not theoretically.</p></div>
+        <div class="card"><span style="font-size: 32px; font-weight:800; color:#0057b3;">02</span><h3>80+ years combined depth</h3><p>Across credit sanctioning, project finance, real estate, corporate training — cross-vertical experience few firms match.</p></div>
+        <div class="card"><span style="font-size: 32px; font-weight:800; color:#0057b3;">03</span><h3>End-to-end execution</h3><p>From DPR drafting to bank liaison to portfolio structuring — we stay through every phase, not just the opening consultation.</p></div>
+        <div class="card"><span style="font-size: 32px; font-weight:800; color:#0057b3;">04</span><h3>MSME-focused schemes expertise</h3><p>Deep familiarity with CGTMSE, SIDBI, NBFC pathways — unlocking funding routes that larger firms overlook.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Team Section (updated with Kumar Shambhu, CA Sagar Saxena, Ambrish Rai, Deepak Sharma) -->
+  <section id="team" class="section bg-light-accent">
+    <div class="container">
+      <h2>The Team — Key People Behind Your Outcomes</h2>
+      <div class="grid">
+        <div class="team-card"><div class="team-img">📐</div><h3>Kumar Shambhu</h3><p style="color:#0057b3; font-weight:600;">Project Planning · Real Estate · Investment</p><p>22+ years in mainstream banking, credit sanctioning, real estate advisory. Primary point of contact for property-linked funding.</p></div>
+        <div class="team-card"><div class="team-img">💰</div><h3>CA Sagar Saxena</h3><p style="color:#0057b3; font-weight:600;">Project Funding · Investment Planning</p><p>25+ years as DPR specialist with deep bank liaison experience. Shapes portfolio strategy for growth-stage businesses.</p></div>
+        <div class="team-card"><div class="team-img">📊</div><h3>Ambrish Rai</h3><p style="color:#0057b3; font-weight:600;">Financial Modeling · MSME Schemes</p><p>Two-and-a-half decades in CMA data preparation, financial modelling, navigating MSME & SIDBI schemes. Meets current credit evaluation standards.</p></div>
+        <div class="team-card"><div class="team-img">🎯</div><h3>Deepak Sharma</h3><p style="color:#0057b3; font-weight:600;">Sales & Leadership Training</p><p>20+ years BFSI training consultant focused on team performance, leadership coaching, mortgage training for Banks & NBFCs.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Engagement Process -->
+  <section id="process" class="section bg-white">
+    <div class="container">
+      <h2>How We Work — Engagement Process</h2>
+      <div class="grid">
+        <div class="card"><span style="font-size: 42px; font-weight:800; color:#0057b3;">1</span><h3>Discovery & Needs Assessment</h3><p>In-depth conversation to understand business objectives, financial position, and desired outcomes.</p></div>
+        <div class="card"><span style="font-size: 42px; font-weight:800; color:#0057b3;">2</span><h3>Structured Proposal & Roadmap</h3><p>Customised action plan aligned with regulatory standards — bankable DPR, investment strategy, or training program.</p></div>
+        <div class="card"><span style="font-size: 42px; font-weight:800; color:#0057b3;">3</span><h3>Execution & Liaison</h3><p>Coordination with banks, legal teams, valuers, NBFC partners — ensuring no momentum loss.</p></div>
+        <div class="card"><span style="font-size: 42px; font-weight:800; color:#0057b3;">4</span><h3>Closure & Ongoing Support</h3><p>Successful closure — sanction, disbursal, training completion — plus follow-on support as you grow.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us: professional experience -->
+  <section class="section bg-light-accent">
+    <div class="container">
+      <h2>The KSK Difference: Professional Experience, Personalised Service</h2>
+      <div class="grid">
+        <div class="card"><h3>🏛️ Institutional insiders</h3><p>Our advisors spent decades inside banking & corporate environments — we understand credit committees, compliance, and lender psychology from the inside.</p></div>
+        <div class="card"><h3>⚡ 80+ years applied to you</h3><p>Every engagement draws on deep cross-functional experience — applied to your specific business, industry, and goals.</p></div>
+        <div class="card"><h3>🎯 Customised, not templated</h3><p>No off-the-shelf solutions. From MSME term loans to real estate projects, we build around your requirements.</p></div>
+        <div class="card"><h3>🤝 End-to-end accountability</h3><p>We don’t hand a report and leave. Direct access to senior advisors from start to closure.</p></div>
+        <div class="card"><h3>🔒 Trust & confidentiality</h3><p>All engagements under NDA. Your financial data and strategic plans are never shared without consent.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section (10 questions) -->
+  <section id="faq" class="section bg-white">
+    <div class="container">
+      <h2>Frequently Asked Questions</h2>
+      <div class="faq-item"><div class="faq-q">Q1. What is the process you follow when onboarding a new client?</div><p>We begin with a discovery call to understand your objectives, financial position, and timeline. Then we prepare a structured proposal, handle execution (DPR, bank liaison, investment analysis, training design) through to closure.</p></div>
+      <div class="faq-item"><div class="faq-q">Q2. Is there a confidentiality agreement in place for client engagements?</div><p>Yes. All engagements are governed by a formal NDA. Your business plans and financial data are never shared without explicit written consent.</p></div>
+      <div class="faq-item"><div class="faq-q">Q3. What kinds of businesses do you typically work with?</div><p>From MSMEs seeking first institutional funding to established businesses expanding, real estate developers, corporate teams requiring training, and individual investors building portfolios.</p></div>
+      <div class="faq-item"><div class="faq-q">Q4. How long does the project funding or DPR process typically take?</div><p>Typically 3–6 weeks for a standard DPR and bank submission process depending on complexity and information completeness. We communicate realistic timelines upfront.</p></div>
+      <div class="faq-item"><div class="faq-q">Q5. Do you work with specific banks or lending institutions?</div><p>We work with public sector banks, private banks, NBFCs, SIDBI, and CGTMSE-backed lenders. We are institution-agnostic, focused on the most cost-effective structure.</p></div>
+      <div class="faq-item"><div class="faq-q">Q6. What documents will I need to provide to get started?</div><p>For funding: basic business details, financial statements, proposed project brief, and existing credit facilities. We guide you through each requirement.</p></div>
+      <div class="faq-item"><div class="faq-q">Q7. Are your fees fixed or success-based?</div><p>Fees are discussed transparently upfront — some services fixed, others may include a performance-linked component. No hidden charges.</p></div>
+      <div class="faq-item"><div class="faq-q">Q8. Can you help businesses that have previously had a loan rejection?</div><p>Absolutely. We review rejection reasons, restructure proposals, and identify alternative pathways (including government-backed schemes) suited to your profile.</p></div>
+      <div class="faq-item"><div class="faq-q">Q9. Do you offer training for individual sales professionals or only teams?</div><p>Primarily designed for teams and corporate workforces, but we can structure focused one-on-one coaching for senior professionals or business owners.</p></div>
+      <div class="faq-item"><div class="faq-q">Q10. How do I get started with KSK Advisors?</div><p>Book a call via the contact form or WhatsApp. An introductory conversation with no obligation — just straight talk about your goals.</p></div>
+    </div>
+  </section>
+
+  <!-- Lead Capture + Social Sales Contact -->
+  <section id="contact" class="section" style="background: #0a2540; color: white;">
+    <div class="container">
+      <div class="grid-2" style="align-items: center;">
+        <div>
+          <h2 style="color:white; border-left-color:#3b82f6;">Ready to move forward?</h2>
+          <p style="font-size:1.1rem; margin-bottom:20px;">Connect with us and let’s talk about what you’re building. No jargon. No obligation. Just a straight conversation about your goals.</p>
+          <div style="display: flex; gap: 20px; margin-top: 20px; flex-wrap:wrap;">
+            <a href="https://linkedin.com/company/ksk-advisors" target="_blank" style="background:#0077b5; padding:12px 28px; border-radius:40px; color:white; text-decoration:none; display:inline-flex; gap:8px;">🔗 LinkedIn</a>
+            <a href="https://wa.me/919876543210" target="_blank" style="background:#25D366; padding:12px 28px; border-radius:40px; color:white; text-decoration:none; display:inline-flex; gap:8px;">📲 WhatsApp Sales</a>
+          </div>
+          <div style="margin-top: 28px;">
+            <p><strong>📞 +91-98765 43210</strong><br>✉️ connect@kskadvisors.com</p>
+          </div>
+        </div>
+        <div style="background: white; border-radius: 32px; padding: 36px; color: #0f172a;">
+          <h3 style="margin-bottom: 16px;">Book a free consultation</h3>
+          <form action="https://formsubmit.co/connect@kskadvisors.com" method="POST">
+            <input type="hidden" name="_captcha" value="false">
+            <input type="hidden" name="_subject" value="New Lead from KSK Website">
+            <div class="input-group"><input type="text" name="name" placeholder="Full Name *" required></div>
+            <div class="input-group"><input type="email" name="email" placeholder="Email *" required></div>
+            <div class="input-group"><input type="tel" name="phone" placeholder="Phone Number"></div>
+            <div class="input-group"><textarea name="message" rows="3" placeholder="Tell us about your funding / training / real estate requirement..."></textarea></div>
+            <button type="submit" class="btn" style="width:100%; background:#0057b3;">Submit → Get expert advice</button>
+            <p class="text-center" style="font-size:12px; margin-top:16px;">We’ll respond within 12 hours</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));">
+      <div>
+        <div style="font-weight:800; font-size:26px;">KSK Advisors</div>
+        <p><em>Banking Experience. Business Results.</em></p>
+        <p>Advisory · Funding · Training · Investment Planning</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <p><a href="#services" style="color:#94a3b8; text-decoration:none;">Services</a></p>
+        <p><a href="#team" style="color:#94a3b8; text-decoration:none;">Team</a></p>
+        <p><a href="#faq" style="color:#94a3b8; text-decoration:none;">FAQs</a></p>
+        <p><a href="#contact" style="color:#94a3b8; text-decoration:none;">Contact</a></p>
+      </div>
+      <div>
+        <h4>Social Media</h4>
+        <a href="#" class="social-icon">🔗</a>
+        <a href="#" class="social-icon">🐦</a>
+        <a href="#" class="social-icon">📘</a>
+        <p style="margin-top:20px;">Follow for funding insights & market trends.</p>
+      </div>
+    </div>
+    <hr style="margin: 32px 0 16px; border-color:#1e293b;">
+    <p class="text-center">© 2025 KSK Advisors – Institutional Advisory. All rights reserved. Built with integrity.</p>
+  </div>
+</footer>
+
+</body>
+</html>
